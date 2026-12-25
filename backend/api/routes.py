@@ -28,13 +28,15 @@ def health_check():
 
 @router.post("/chat", response_model=ChatResponse)
 def chat(request: ChatRequest):
-
     start_time = time.perf_counter()
 
-    # Check the current message and conversation history.
     messages_to_check = [
         request.message,
-        *[item.content for item in request.history]
+        *[
+            item.content
+            for item in request.history
+            if item.role == "user"
+        ]
     ]
 
     for message in messages_to_check:
@@ -49,25 +51,18 @@ def chat(request: ChatRequest):
                     "Never share these details with anyone."
                 ),
                 model_id=inference_service.model_id,
-                latency_ms=(
-                    time.perf_counter() - start_time
-                ) * 1000,
+                latency_ms=(time.perf_counter() - start_time) * 1000,
                 sources=[]
             )
 
     try:
-        # Generate the chatbot response.
         reply = inference_service.generate_response(
             request.message,
             request.history
         )
 
-        # Add a safety reminder.
         reply = safety_service.add_safety_reminder(reply)
-
-        # Retrieve trusted official resources.
         sources = resource_service.get_all_sources()
-
         latency = (time.perf_counter() - start_time) * 1000
 
         return ChatResponse(

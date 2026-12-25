@@ -1,29 +1,14 @@
-# Python
-__pycache__/
-*.py[cod]
-*.pyo
-
-# Virtual environment
+﻿# Python virtual environments
 .venv/
-venv/
 
 # Environment variables
 .env
 
-# Testing
+# Python cache files
+__pycache__/
+*.pyc
 .pytest_cache/
-.coverage
-htmlcov/
 
-# IDE
-.vscode/
-
-# Model files
-*.safetensors
-*.bin
-*.pt
-*.pth
+# Model files and caches
 *.gguf
-
-# Model caches
 .cache/
