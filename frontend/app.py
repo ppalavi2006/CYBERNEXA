@@ -32,7 +32,7 @@ if "messages" not in st.session_state:
 
 # Header
 st.title("🔐 CYBERNEXA")
-st.caption("AI-Powered Cybersecurity Assistant")
+st.caption("Indian Consumer Rights & Cyber-Safety Assistant")
 
 st.divider()
 
@@ -94,6 +94,8 @@ if user_input:
         }
         for message in st.session_state.messages
     ]
+
+    history = history[-20:]
 
     # Display user message
     st.session_state.messages.append({
