@@ -1,0 +1,14 @@
+{
+  "cybercrime": {
+    "name": "National Cyber Crime Reporting Portal",
+    "url": "https://cybercrime.gov.in/",
+    "helpline": "1930",
+    "description": "Report financial cyber fraud and other cybercrime incidents."
+  },
+  "consumer": {
+    "name": "National Consumer Helpline",
+    "url": "https://consumerhelpline.gov.in/",
+    "helpline": "1915",
+    "description": "Register consumer complaints related to defective products, refunds and services."
+  }
+}
