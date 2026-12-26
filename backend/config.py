@@ -1,21 +1,14 @@
-from pydantic_settings import BaseSettings, SettingsConfigDict
+import os
 
 
-class Settings(BaseSettings):
-    APP_NAME: str = "CYBERNEXA"
-    APP_VERSION: str = "1.0.0"
-    API_PREFIX: str = ""
+class Settings:
+    APP_NAME: str = os.getenv("APP_NAME", "CYBERNEXA")
+    APP_VERSION: str = os.getenv("APP_VERSION", "1.0.0")
 
-    MODEL_PROVIDER: str = "mock"
-    MODEL_ID: str = "mock-model"
-
-    MAX_MESSAGE_LENGTH: int = 2000
-    MAX_HISTORY_MESSAGES: int = 20
-
-    model_config = SettingsConfigDict(
-        env_file=".env",
-        env_file_encoding="utf-8",
-        extra="ignore"
+    MODEL_PROVIDER: str = os.getenv("MODEL_PROVIDER", "lora")
+    MODEL_ID: str = os.getenv("MODEL_ID", "Qwen/Qwen2.5-3B-Instruct")
+    MODEL_ADAPTER_PATH: str = os.getenv(
+        "MODEL_ADAPTER_PATH", "Paras178/cybernexa-final-adapter-v2"
     )
 
 

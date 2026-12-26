@@ -12,3 +12,6 @@ __pycache__/
 # Model files and caches
 *.gguf
 .cache/
+
+.env
+backend/models/final_adapter_v2/
