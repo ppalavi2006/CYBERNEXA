@@ -1,0 +1,13 @@
+
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+streamlit
+httpx
+pytest
+python-dotenv
+transformers
+torch
+peft
+accelerate
