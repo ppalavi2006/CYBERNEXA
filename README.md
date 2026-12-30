@@ -326,8 +326,6 @@ Developed to make cyber-safety information and consumer-rights guidance more acc
 
 Project Contributors
 
-Project Repository: https://github.com/ppalavi2006/CYBERNEXA
-
 | S. No. | Name | 
 |---|---|
 | 1 | Meenakshi Devi D | 
@@ -336,6 +334,8 @@ Project Repository: https://github.com/ppalavi2006/CYBERNEXA
 | 4 | Nirjala Chauhan  |
 | 5 | Nithyashree G    |
 | 6 | Mohammed Faiz    |
+
+Project Repository: https://github.com/ppalavi2006/CYBERNEXA
 
 Disclaimer
 
