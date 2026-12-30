@@ -329,7 +329,7 @@ Project Contributors
 Project Repository: https://github.com/ppalavi2006/CYBERNEXA
 
 | S. No. | Name | 
-|:---:|---|---|
+|---|---|
 | 1 | Meenakshi Devi D | 
 | 2 | Pallavi S Undi   | 
 | 3 | Paras Gorwade    | 
