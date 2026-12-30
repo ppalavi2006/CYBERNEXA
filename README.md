@@ -18,8 +18,11 @@ Project Overview
 | Model Execution | Google Colab (remote GPU runtime) |
 | Language | Python |
 
-## 🎯 Objectives
+<img width="1917" height="867" alt="image" src="https://github.com/user-attachments/assets/07273591-d960-43a4-9648-86f3d86bb434" />
 
+<img width="1917" height="872" alt="image" src="https://github.com/user-attachments/assets/0bdd4ee3-bb84-45a1-9e8d-4300d5a68290" />
+
+Objectives
 - Provide accessible guidance for common cyber fraud situations.
 - Help users understand the immediate steps to take after online financial fraud.
 - Guide users towards official Indian cybercrime reporting channels.
@@ -27,9 +30,7 @@ Project Overview
 - Reduce the risk of users sharing sensitive banking information.
 - Provide responses that are concise, practical and relevant to Indian users.
 
----
-
-## ✨ Key Features
+Key Features
 
 | Feature | Description |
 |---|---|
@@ -44,9 +45,7 @@ Project Overview
 | Light and Dark Themes | Allows users to switch between two interface themes. |
 | Backend Health Check | Checks whether the backend service is reachable and ready. |
 
----
-
-## 🛠️ Technologies Used
+Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -61,9 +60,7 @@ Project Overview
 | Google Colab | Remote model execution |
 | ngrok | Exposing the remote backend through an accessible URL |
 
----
-
-## 🏗️ System Architecture
+System Architecture
 
 CYBERNEXA follows a frontend-backend architecture.
 
@@ -106,11 +103,9 @@ CYBERNEXA follows a frontend-backend architecture.
                     USER
 ```
 
-**Model execution:** The fine-tuned model is executed using a Google Colab runtime rather than placing the entire inference workload on the local laptop. The Streamlit frontend communicates with the remote backend through its configured API URL.
+Model execution: The fine-tuned model is executed using a Google Colab runtime rather than placing the entire inference workload on the local laptop. The Streamlit frontend communicates with the remote backend through its configured API URL.
 
----
-
-## 🔄 How It Works
+How It Works
 
 1. The user opens the CYBERNEXA application.
 2. The user enters a question about a cyber scam or consumer complaint.
@@ -120,9 +115,7 @@ CYBERNEXA follows a frontend-backend architecture.
 6. The backend adds safety reminders and official resource information.
 7. The generated response is displayed in the frontend.
 
----
-
-## 🛡️ Official Indian Resources
+Official Indian Resources
 
 CYBERNEXA provides access to important Indian reporting and consumer-support channels.
 
@@ -134,9 +127,7 @@ CYBERNEXA provides access to important Indian reporting and consumer-support cha
 | Consumer Helpline Website | Register consumer complaints | [consumerhelpline.gov.in](https://consumerhelpline.gov.in/) |
 | e-Jagriti | Consumer dispute services | [e-jagriti.gov.in](https://e-jagriti.gov.in/) |
 
----
-
-## 📂 Project Structure
+Project Structure
 
 ```text
 CYBERNEXA/
@@ -176,7 +167,7 @@ CYBERNEXA/
 └── README.md
 ```
 
-### Important Files
+Important Files
 
 | File | Responsibility |
 |---|---|
@@ -190,14 +181,12 @@ CYBERNEXA/
 | `backend/resources/official_resources.json` | Stores official reporting resources |
 | `tests/test_api.py` | Contains API tests |
 
----
-
-## 🚀 Installation and Setup
+Installation and Setup
 
 ### 1. Clone the Repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/ppalavi2006/CYBERNEXA
 cd CYBERNEXA
 ```
 
@@ -259,9 +248,7 @@ The application will open in your browser.
 
 **Note:** The commands above describe the local setup. For the project's remote inference setup, the Colab backend must be running and the frontend's `API_BASE_URL` must point to its active exposed URL.
 
----
-
-## 🔌 API Endpoints
+API Endpoints
 
 The FastAPI backend provides the following endpoints:
 
@@ -272,7 +259,7 @@ The FastAPI backend provides the following endpoints:
 | POST | `/chat` | Generates an AI response |
 | POST | `/compare` | Compares base and fine-tuned model responses |
 
-### Example Chat Request
+Example Chat Request
 
 ```json
 {
@@ -281,7 +268,7 @@ The FastAPI backend provides the following endpoints:
 }
 ```
 
-### API Documentation
+API Documentation
 
 When the backend is running, the interactive API documentation is available at:
 
@@ -289,9 +276,7 @@ When the backend is running, the interactive API documentation is available at:
 http://localhost:8000/docs
 ```
 
----
-
-## 🧪 Testing
+Testing
 
 The project includes API tests for basic functionality.
 
@@ -309,18 +294,14 @@ Run the tests using:
 pytest
 ```
 
----
-
-## 🔒 Safety Considerations
+Safety Considerations
 
 - The application checks for potentially sensitive numerical information.
 - Users are reminded not to share OTPs, UPI PINs, passwords or CVVs.
 - Official reporting resources are provided for further assistance.
 - AI-generated responses should be verified through the relevant official authorities.
 
----
-
-## ⚠️ Limitations
+Limitations
 
 - The AI model may occasionally generate inaccurate or incomplete information.
 - Model inference depends on the availability of the remote runtime.
@@ -328,9 +309,7 @@ pytest
 - The application is an informational assistant and does not directly file complaints or process refunds.
 - The project does not replace official cybercrime reporting channels, banks or legal professionals.
 
----
-
-## 🔮 Future Improvements
+ Future Improvements
 
 - Add support for regional Indian languages.
 - Improve the accuracy of cyber-fraud detection and response generation.
@@ -339,18 +318,25 @@ pytest
 - Improve deployment reliability and reduce inference latency.
 - Introduce additional safety and response-validation mechanisms.
 
----
+Project
 
-## 👥 Project
-
-**CYBERNEXA – AI-Powered Indian Cyber Safety & Consumer Rights Assistant**
-
+CYBERNEXA – AI-Powered Indian Cyber Safety & Consumer Rights Assistant
+Domain - Artificial Intelligence, Cyber Security and Consumer Rights
 Developed to make cyber-safety information and consumer-rights guidance more accessible, understandable and actionable for Indian users.
 
----
+Project Contributors
 
-## 📜 Disclaimer
+Project Repository: https://github.com/ppalavi2006/CYBERNEXA
+| S. No. | Name | 
+|:---:|---|---|
+| 1 | Meenakshi Devi D | 
+| 2 | Pallavi S Undi   | 
+| 3 | Paras Gorwade    | 
+| 4 | Nirjala Chauhan  |
+| 5 | Nithyashree G    |
+| 6 | Mohammed Faiz    |
+
+Disclaimer
 
 CYBERNEXA is an educational and informational project. Its responses are AI-generated and should not be considered official legal, financial or government advice. For actual cybercrime incidents and consumer complaints, users should contact the appropriate official authorities.
 
-**Stay informed. Stay protected. Stay CYBERNEXA.**
